@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steven Anderson — Fractional Data, BI &amp; Supply Chain Consulting</title>
+  <meta
+    name="description"
+    content="Fractional 1099 data engineering, business intelligence (BI), and supply chain analytics consulting by Steven Anderson. 14+ years enterprise experience; remote in Central Time."
+  />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1e3a5f;
+      --accent-hover: #152943;
+      --accent-soft: #eef4fa;
+      --radius: 12px;
+      --max-w: 960px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header / Nav */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 24px;
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.92rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 48px;
+      background: linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      margin: 0 0 16px;
+      max-width: 24ch;
+    }
+
+    .lead {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 68ch;
+      margin: 0 0 28px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-alt);
+      text-decoration: none;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 52px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin: 0 0 28px;
+      max-width: 66ch;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    ul.clean-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 8px;
+    }
+
+    ul.clean-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Pricing Table */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      margin-bottom: 18px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .rate-pill {
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .notes-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+    }
+
+    /* Contact / Footer */
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    footer {
+      padding: 28px 0 44px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 640px) {
+      nav {
+        gap: 14px;
+        font-size: 0.86rem;
+      }
+      .hero {
+        padding-top: 44px;
+      }
+    }
+
+    @media print {
+      header, .cta-row {
+        display: none;
+      }
+      body {
+        background: #ffffff;
+      }
+      section, .hero {
+        padding: 24px 0;
+        border-bottom: 1px solid #cbd5e1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <div class="brand">Steven Anderson <span>| Fractional Data &amp; BI</span></div>
+      <nav aria-label="Primary Navigation">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#rates">Rates &amp; Terms</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">1099 Independent Consultant • Remote (Central Time)</div>
+        <h1>Fractional Data Engineering, BI &amp; Supply Chain Analytics</h1>
+        <p class="lead">
+          Senior data engineer, BI architect, and supply chain analytics leader with
+          <strong>14+ years of enterprise experience at Walmart Home Office</strong>, helping
+          operations, logistics, and analytics teams move faster without full-time senior
+          overhead. Available on a capped fractional schedule to mentor analyst talent,
+          stabilize data pipelines, and build clear, decision-ready dashboards.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto: spander1135@gmail.com?subject=Fractional%20Data%20%26%20BI%20Consulting%20Inquiry">
+            Start a Conversation
+          </a>
+          <a class="btn btn-secondary" href="assets/Steven_Anderson_Consulting_Overview.pdf" download>
+            Download 1-Page Overview (PDF)
+          </a>
+        </div>
+        <div class="meta-strip">
+          <span><strong>Base:</strong> Sand Springs, OK (CST)</span>
+          <span><strong>Cadence:</strong> Up to 2 hrs/day, M–F (10 hrs/wk)</span>
+          <span><strong>Onboarding:</strong> W-9 &amp; 1099-NEC ready</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities">
+      <div class="container">
+        <h2>Core Capabilities</h2>
+        <p class="section-sub">
+          Practical, high-leverage analytics and data engineering tailored for teams that need
+          senior execution without adding a full-time headcount.
+        </p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Data Engineering &amp; Pipelines</h3>
+            <ul class="clean-list">
+              <li>SQL, ETL/ELT automation, and data quality controls</li>
+              <li>Query and pipeline performance optimization</li>
+              <li>Cloud &amp; analytics workflows (BigQuery/GCP, Alteryx, Dataiku, Airflow, GitHub)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Business Intelligence &amp; Reporting</h3>
+            <ul class="clean-list">
+              <li>Executive and operational KPI dashboards</li>
+              <li>Self-service analytics, reporting triage, and data blending</li>
+              <li>Clear dashboard UX and visual layout design (Tableau, Power BI)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Supply Chain, Operations &amp; Mentoring</h3>
+            <ul class="clean-list">
+              <li>Import/logistics visibility, capacity &amp; workflow automation, and reporting standards</li>
+              <li>Mentoring and onboarding analysts on SQL, BI tools, and data best practices</li>
+              <li>AI-assisted coding and documentation workflows to ship efficiently in part-time hours</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Optional Creative &amp; Design Add-Ons</h3>
+            <p>
+              Available separately for standalone visual needs—such as custom logos, lettermarks,
+              or branded visual assets—scoped outside standard data/BI retainers so engineering
+              and design stay cleanly separated.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <div class="container">
+        <h2>Availability, Schedule &amp; Cadence</h2>
+        <p class="section-sub">
+          Designed for steady, predictable weekly momentum in Central Time.
+        </p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Target Schedule &amp; Format</h3>
+            <ul class="clean-list">
+              <li><strong>Hours:</strong> Up to 2 hours/day, Monday–Friday (10 hours/week; up to 43 hours/month on a monthly retainer)</li>
+              <li><strong>Time Zone:</strong> Central Time (CST/CDT), within an agreed daily window</li>
+              <li><strong>Work Style:</strong> Primarily async heads-down building, reviewing, and documenting, paired with live check-ins or mentoring as needed</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Flexibility &amp; Time Off</h3>
+            <ul class="clean-list">
+              <li>Flexible rescheduling of daily hours within the same workweek</li>
+              <li>Planned time off of a full week or more is communicated in advance and pro-rated on a monthly retainer unless made up by mutual agreement</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rates">
+      <div class="container">
+        <h2>Engagement Tracks, Rates &amp; Key Terms</h2>
+        <p class="section-sub">
+          Choose billed-by-the-hour or a capped monthly retainer (reviewed at the start of each month).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Track</th>
+                <th>Best For</th>
+                <th>Hourly Rate</th>
+                <th>Monthly Retainer (Up to 43 Hrs)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Mentoring &amp; Support</strong></td>
+                <td>Analyst mentoring/onboarding, reporting triage, BI/data advisory, code/query reviews</td>
+                <td><span class="rate-pill">$100/hr</span></td>
+                <td><span class="rate-pill">$4,000/mo</span></td>
+              </tr>
+              <tr>
+                <td><strong>Mentoring, Support &amp; Active Development</strong></td>
+                <td>Hands-on SQL/ETL builds, pipeline fixes, dashboard creation, architecture</td>
+                <td><span class="rate-pill">$150/hr</span></td>
+                <td><span class="rate-pill">$6,000/mo</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="notes-box">
+          <ul class="clean-list">
+            <li><strong>Mixed-Tier &amp; Overages:</strong> Occasional active development hours requested on the Mentoring &amp; Support track carry a <strong>+$50/hr</strong> differential ($150/hr). Hours beyond the monthly retainer cap require prior written approval at the applicable hourly rate.</li>
+            <li><strong>Rollover Cap (Retainers):</strong> Up to <strong>10 unused retainer hours</strong> roll into the immediately following calendar month, are used first, and expire at the end of that month if unused.</li>
+            <li><strong>Invoicing &amp; Payment:</strong> First month on a retainer is <strong>50% upfront / 50% at month-end</strong>; subsequent months are billed monthly on <strong>Net 15</strong> or <strong>Net 30</strong> terms.</li>
+            <li><strong>Term &amp; Notice:</strong> Month-to-month with <strong>15–30 days' written notice</strong>.</li>
+            <li><strong>Confidentiality &amp; IP:</strong> Mutual confidentiality/NDA protection; client owns custom deliverables upon payment, with generalized reference playbooks kept strictly free of client-specific data.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Get in Touch</h2>
+        <p class="section-sub">
+          Open to fractional retainers and scoped analytics/BI engagements.
+        </p>
+        <div class="contact-box">
+          <div>
+            <strong>Steven Anderson</strong><br />
+            Sand Springs, OK • Central Time<br />
+            Email: <a href="mailto: spander1135@gmail.com">spander1135@gmail.com</a> • Phone: <a href="tel:4796405340">479.640.5340</a><br />
+            Links: <a href="https:/www.linkedin.com/in/steven-anderson-1937b249" target="_blank" rel="noopener">LinkedIn</a> • <a href="https:/github.com/swordless-saru/Professional-Portfolio" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <a class="btn btn-primary" href="mailto:spander1135@gmail.com?subject=Fractional%20Consulting%20Chat">
+            Email Steven
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="yr">2026</span> Steven Anderson. All rights reserved.</span>
+      <span>1099 Independent Consulting • Data, BI &amp; Supply Chain Analytics</span>
+    </div>
+  </footer>
+
+  <script>
+    const el = document.getElementById("yr");
+    if (el && new Date().getFullYear() > 2026) {
+      el.textContent = "2026–" + new Date().getFullYear();
+    }
+  </script>
+</body>
+</html>
