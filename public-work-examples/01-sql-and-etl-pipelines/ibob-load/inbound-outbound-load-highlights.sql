@@ -1,5 +1,5 @@
 /*
-ETL Name: INBOUND-OUTBOUND LOAD (Key Techniques)
+ETL Name: INBOUND-OUTBOUND LOAD (Highlights)
 Platform: Google Bigquery
 
 Purpose: Consolidate load tracking scross multiple sources into single source of truth for use by data analytics, machine learning, dashboards, and KPIs. 
